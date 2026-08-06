@@ -1,0 +1,6 @@
+@TKCN.Api_HostAddress = http://localhost:5120
+
+GET {{TKCN.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
